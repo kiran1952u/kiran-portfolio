@@ -7,7 +7,7 @@ export const personalInfo = {
   summary: `Results-driven QA Automation Engineer with 4+ years of experience designing and maintaining scalable automation frameworks for web, API, and mobile applications. Proven track record of reducing regression effort by 70%, scaling system throughput by 10x, and enabling enterprise-grade quality across high-volume production environments. Expert in Selenium WebDriver, TestNG, Cucumber (BDD), Rest Assured, and CI/CD pipeline integration using Jenkins. Adept at collaborating across Agile/Scrum teams to accelerate delivery cycles and ensure zero-defect releases.`,
   location: 'Mumbai, Maharashtra, India',
   email: 'kirannikam211@gmail.com',
-  linkedin: 'https://linkedin.com/in/kiran-nikam',
+  linkedin: 'https://www.linkedin.com/in/kirannikam19/',
   github: 'https://github.com/kirannikam211',
   phone: '+91 9137884572',
   philosophy: `Quality is not an act, it is a habit. I believe that automation done right is not just about writing tests — it's about building a safety net that gives development teams the confidence to ship faster. Every bug I prevent in production is a user experience saved, a business reputation protected.`,
