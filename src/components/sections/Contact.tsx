@@ -80,7 +80,7 @@ export function Contact() {
                   <Linkedin size={20} className="text-[#0A66C2]" />
                   <div>
                     <p className="text-sm font-medium text-[var(--text-primary)]">LinkedIn</p>
-                    <p className="text-xs text-[var(--text-muted)]">linkedin.com/in/kiran-nikam</p>
+                    <p className="text-xs text-[var(--text-muted)]">linkedin.com/in/kirannikam19</p>
                   </div>
                 </a>
                 <a href={personalInfo.github} target="_blank" rel="noopener noreferrer"
