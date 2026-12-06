@@ -1,4 +1,4 @@
-import type { SkillCategory, Experience, Achievement, QAShowcaseItem } from '@/types';
+import type { SkillCategory, Experience, Achievement, Certification, QAShowcaseItem } from '@/types';
 
 export const personalInfo = {
   name: 'Kiran Nikam',
@@ -263,6 +263,16 @@ export const achievements: Achievement[] = [
     label: 'Years of Experience',
     description: 'Across web, mobile, API, and performance testing domains',
     icon: '🏆',
+  },
+];
+
+export const certifications: Certification[] = [
+  {
+    title: 'Certification Title (placeholder)',
+    issuer: 'Issuing Organization',
+    date: '2024',
+    credentialUrl: '',
+    fileUrl: '',
   },
 ];
 
