@@ -39,6 +39,14 @@ export interface Achievement {
   icon: string;
 }
 
+export interface Certification {
+  title: string;
+  issuer: string;
+  date: string;
+  credentialUrl?: string;
+  fileUrl?: string;
+}
+
 export interface QAShowcaseItem {
   title: string;
   type: 'Test Case' | 'Bug Report' | 'Test Plan' | 'Test Strategy' | 'RTM' | 'Automation Report';
